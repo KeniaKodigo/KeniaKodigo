@@ -1,5 +1,5 @@
 # 💫 About Me:
-Coach de programacion y desarrolladora web
+Coach de programacion y desarrolladora web, me encantana el cafe ☕🍪
 
 
 ## 🌐 Socials:
